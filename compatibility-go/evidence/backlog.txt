@@ -1,0 +1,3 @@
+grafana=12.3.0 datasource=compat-prometheus prometheus_up=1
+queue=compat-observe-880219e951e54f7db9b720a10d963231 prometheus_ready=3 grafana_ready=3 alert_firing=True
+queue=compat-observe-880219e951e54f7db9b720a10d963231 prometheus_ready=0 grafana_ready=0 alert_firing=False

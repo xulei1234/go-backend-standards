@@ -1,0 +1,8 @@
+goctl version 1.7.3 darwin/arm64
+libprotoc 29.3
+protoc-gen-go v1.36.11
+protoc-gen-go-grpc 1.5.1
+Done.
+Done.
+?   	compatibility.local/runtime/pb	[no test files]
+API and RPC regeneration matched; generated RPC package compiled.

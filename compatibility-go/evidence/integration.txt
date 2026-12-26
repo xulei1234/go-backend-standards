@@ -1,0 +1,51 @@
+=== RUN   TestGeneratorProtocol
+=== RUN   TestGeneratorProtocol/protoc-gen-go
+=== RUN   TestGeneratorProtocol/protoc-gen-go-grpc
+--- PASS: TestGeneratorProtocol (0.06s)
+    --- PASS: TestGeneratorProtocol/protoc-gen-go (0.04s)
+    --- PASS: TestGeneratorProtocol/protoc-gen-go-grpc (0.02s)
+=== RUN   TestEntMySQLTransaction
+    infrastructure_test.go:95: business_key=ent-1798204802322620000 rollback=0 committed=1
+--- PASS: TestEntMySQLTransaction (0.14s)
+=== RUN   TestOutboxWorker
+asynq: pid=438 2026/12/25 13:20:02.434629 INFO: Starting processing
+asynq: pid=438 2026/12/25 13:20:02.444546 WARN: Retry exhausted for task id=7ebdeb4e-ee53-4976-a98a-11ca15cc87e4
+    infrastructure_test.go:191: event=event-1798204802421250000 tasks=cdefb370-9287-407c-8941-1f593c14370f,c9290288-b2a2-4ecd-869c-a51808f88e4b archived=7ebdeb4e-ee53-4976-a98a-11ca15cc87e4 attempts=3 receipts=1
+asynq: pid=438 2026/12/25 13:20:03.458592 INFO: Starting graceful shutdown
+asynq: pid=438 2026/12/25 13:20:04.456443 INFO: Waiting for all workers to finish...
+asynq: pid=438 2026/12/25 13:20:04.456505 INFO: All workers have finished
+asynq: pid=438 2026/12/25 13:20:04.460730 INFO: Exiting
+--- PASS: TestOutboxWorker (2.14s)
+=== RUN   TestRedisCache
+--- PASS: TestRedisCache (0.17s)
+=== RUN   TestRabbitRedelivery
+    infrastructure_test.go:289: message_id=amqp-1798204804737454000 confirmed=true redelivered=true receipts=1
+--- PASS: TestRabbitRedelivery (0.11s)
+=== RUN   TestProtobufContract
+--- PASS: TestProtobufContract (0.00s)
+=== RUN   TestRESTToRPC
+=== RUN   TestRESTToRPC/compatibility
+=== RUN   TestRESTToRPC/missing
+--- PASS: TestRESTToRPC (0.00s)
+    --- PASS: TestRESTToRPC/compatibility (0.00s)
+    --- PASS: TestRESTToRPC/missing (0.00s)
+=== RUN   TestRESTContract
+--- PASS: TestRESTContract (0.00s)
+=== RUN   TestRPCContract
+--- PASS: TestRPCContract (0.00s)
+=== RUN   TestDynamicSchedule
+asynq: pid=438 2026/12/25 13:20:04.838253 INFO: Starting processing
+asynq: pid=438 2026/12/25 13:20:04.839216 INFO: Scheduler starting
+asynq: pid=438 2026/12/25 13:20:04.839225 INFO: Scheduler timezone is set to UTC
+asynq: pid=438 2026/12/25 13:20:04.941467 INFO: Successfully registered periodic task: cronspec="@every 1s" task="window", entryID=7acddf84-643a-481a-8a9f-b1acad37a93a
+asynq: pid=438 2026/12/25 13:20:06.141669 INFO: Successfully unregistered periodic task: entryID=7acddf84-643a-481a-8a9f-b1acad37a93a
+    schedule_test.go:110: window=plan-1798204804789689000 periodic=2 manual_task=d2314793-dca2-44a0-b0e4-1e707e023b0a handled=3 receipts=1
+asynq: pid=438 2026/12/25 13:20:08.348326 INFO: Scheduler shutting down
+asynq: pid=438 2026/12/25 13:20:08.349127 INFO: Scheduler stopped
+asynq: pid=438 2026/12/25 13:20:08.349132 INFO: Starting graceful shutdown
+asynq: pid=438 2026/12/25 13:20:08.861684 INFO: Waiting for all workers to finish...
+asynq: pid=438 2026/12/25 13:20:08.861717 INFO: All workers have finished
+asynq: pid=438 2026/12/25 13:20:08.865697 INFO: Exiting
+--- PASS: TestDynamicSchedule (4.12s)
+PASS
+ok  	compatibility.local/runtime	7.647s

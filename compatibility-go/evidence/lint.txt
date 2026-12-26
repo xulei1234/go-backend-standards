@@ -1,0 +1,2 @@
+golangci-lint has version 2.6.2 built with go1.25.3 from dc16cf43 on 2025-11-14T13:00:52Z
+0 issues.

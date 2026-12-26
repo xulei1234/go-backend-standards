@@ -1,0 +1,1 @@
+grafana=12.3.0 datasource=compat-prometheus prometheus_up=1

@@ -1,0 +1,10 @@
+=== RUN   TestProtobufContract
+--- PASS: TestProtobufContract (0.00s)
+=== RUN   TestGeneratorProtocol
+=== RUN   TestGeneratorProtocol/protoc-gen-go
+=== RUN   TestGeneratorProtocol/protoc-gen-go-grpc
+--- PASS: TestGeneratorProtocol (0.01s)
+    --- PASS: TestGeneratorProtocol/protoc-gen-go (0.01s)
+    --- PASS: TestGeneratorProtocol/protoc-gen-go-grpc (0.01s)
+PASS
+ok  	command-line-arguments	1.736s

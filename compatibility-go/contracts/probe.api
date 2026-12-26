@@ -1,0 +1,11 @@
+syntax = "v1"
+
+type ProbeReply {
+	State string `json:"state"`
+}
+
+service probe {
+	@handler GetProbe
+	get /probe returns (ProbeReply)
+}
+

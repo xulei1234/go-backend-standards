@@ -1,0 +1,7 @@
+go version go1.25.13 darwin/arm64
+protoc-gen-go v1.36.11
+protoc-gen-go-grpc 1.5.1
+libprotoc 33.5
+goctl version 1.10.2 darwin/arm64
+golangci-lint has version 2.12.2 built with go1.25.13 from (unknown, modified: ?, mod sum: "h1:7+d1uY0bq1MU2UV3R5pW5Q7QWdcoq4naMRXM+gsJKrs=") on (unknown)
+Redis server v=8.8.0 sha=00000000:1 malloc=libc bits=64 build=97916f072cb629ad

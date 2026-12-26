@@ -1,0 +1,5 @@
+syntax = "proto3";
+package compatibility;
+option go_package = "compatibility.local/runtime/pb";
+message Probe { optional int64 id = 1; }
+service ProbeService { rpc Check(Probe) returns (Probe); }
